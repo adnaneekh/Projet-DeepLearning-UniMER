@@ -8,7 +8,7 @@ Ce projet reproduit l'article **UniMER** (Qin & Anastasiu, EMNLP 2026) : reconna
 
 - Adnane Elkherchi
 - Youness El Yacoubi
-- Abudellah Ban
+- Abdullah Ban
 - Youssef Mrabet
 
 ## Objectifs du projet
