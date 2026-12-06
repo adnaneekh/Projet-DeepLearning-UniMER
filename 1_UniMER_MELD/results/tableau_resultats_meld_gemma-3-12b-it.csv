@@ -1,0 +1,9 @@
+variante,exactitude,F1_pondere,macro_F1
+toujours neutral,48.1,31.3,9.3
+gelé + rég. log. (référence),38.4,39.2,24.7
+LoRA + mean,66.5,66.3,52.0
+LoRA + prototype,67.2,66.6,52.4
+"article : complet (texte + vidéo, prototypes)",71.1,70.7,58.7
+article : sans prototypes,70.6,70.4,57.3
+"article : texte seul, sans prototypes",69.9,69.3,54.6
+article : sans prototypes ni LoRA,66.7,65.6,49.7

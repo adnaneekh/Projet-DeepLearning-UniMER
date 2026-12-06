@@ -1,0 +1,12 @@
+{
+ "dataset": "meld",
+ "modele": "unsloth/gemma-3-12b-it",
+ "pooling": "prototype",
+ "seed": 42,
+ "quick": false,
+ "n_train": 9989,
+ "n_test": 2610,
+ "duree_min": 182.8,
+ "fraction_epoque": 1.0,
+ "micro_lot": 4
+}

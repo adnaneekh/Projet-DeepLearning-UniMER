@@ -1,0 +1,9 @@
+{
+ "dataset": "meld",
+ "modele": "unsloth/gemma-3-12b-it",
+ "pooling": "gele_reglog",
+ "seed": 0,
+ "quick": false,
+ "n_train": 9989,
+ "n_test": 2610
+}
